@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="index,follow">
+<title>Support — Offline Email AI</title>
+<style>
+  :root {
+    --bg: #1d1d1f;
+    --surface: #2a2a2c;
+    --text: #f5f5f7;
+    --text-secondary: #a1a1a6;
+    --text-tertiary: #86868b;
+    --divider: #3a3a3c;
+    --accent: #2997ff;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text",
+                 "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.47059;
+    font-weight: 400;
+    letter-spacing: -0.022em;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  .container {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 72px 24px 96px;
+  }
+  header {
+    border-bottom: 1px solid var(--divider);
+    padding-bottom: 28px;
+    margin-bottom: 48px;
+  }
+  .eyebrow {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--accent);
+    letter-spacing: 0.02em;
+    margin: 0 0 12px;
+    text-transform: uppercase;
+  }
+  h1 {
+    font-size: 40px;
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+    font-weight: 600;
+    margin: 0 0 8px;
+  }
+  .tagline {
+    font-size: 18px;
+    color: var(--text-secondary);
+    margin: 0;
+  }
+  h2 {
+    font-size: 24px;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    font-weight: 600;
+    margin: 48px 0 16px;
+  }
+  p, li {
+    font-size: 17px;
+    line-height: 1.52;
+    color: var(--text);
+  }
+  ul, ol { padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  li::marker { color: var(--text-tertiary); }
+  strong { font-weight: 600; }
+  a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  a:hover { text-decoration: underline; }
+  details {
+    background: var(--surface);
+    border: 1px solid var(--divider);
+    border-radius: 14px;
+    padding: 0;
+    margin: 12px 0;
+    overflow: hidden;
+    transition: background 0.2s ease;
+  }
+  details[open] { background: var(--surface); }
+  summary {
+    cursor: pointer;
+    padding: 18px 22px;
+    font-weight: 500;
+    font-size: 17px;
+    list-style: none;
+    position: relative;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after {
+    content: "+";
+    position: absolute;
+    right: 22px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-tertiary);
+    font-weight: 300;
+    font-size: 22px;
+    transition: transform 0.2s ease;
+  }
+  details[open] summary::after {
+    content: "–";
+  }
+  .faq-body {
+    padding: 0 22px 20px;
+    color: var(--text);
+  }
+  .faq-body p { margin: 0 0 10px; }
+  .contact-card {
+    background: var(--surface);
+    border: 1px solid var(--divider);
+    border-radius: 14px;
+    padding: 28px;
+    margin-top: 24px;
+    text-align: center;
+  }
+  .contact-card h3 {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 0 0 8px;
+  }
+  .contact-card p {
+    color: var(--text-secondary);
+    margin: 0 0 18px;
+  }
+  .contact-btn {
+    display: inline-block;
+    background: var(--accent);
+    color: #ffffff;
+    padding: 12px 24px;
+    border-radius: 980px;
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+  }
+  .contact-btn:hover {
+    opacity: 0.85;
+    text-decoration: none;
+  }
+  footer {
+    margin-top: 72px;
+    padding-top: 28px;
+    border-top: 1px solid var(--divider);
+    font-size: 13px;
+    color: var(--text-tertiary);
+  }
+  footer p { font-size: 13px; color: var(--text-tertiary); }
+</style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">Offline Email AI</p>
+      <h1>Support</h1>
+      <p class="tagline">Answers to common questions, plus a direct line to the developer.</p>
+    </header>
+
+    <h2>Getting started</h2>
+
+    <details>
+      <summary>How do I add my email account?</summary>
+      <div class="faq-body">
+        <p>Open the app, tap <strong>Add Email Account</strong>, choose your provider (Gmail, iCloud, Outlook, Yahoo, or Custom), enter your email address and password, and tap <strong>Connect</strong>. The app verifies the IMAP and SMTP connection before saving.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Gmail says my password is wrong.</summary>
+      <div class="faq-body">
+        <p>Google no longer allows third-party apps to sign in with your regular Gmail password. You need to generate an <strong>App Password</strong>:</p>
+        <ol>
+          <li>Enable two-step verification on your Google account.</li>
+          <li>Visit myaccount.google.com/apppasswords.</li>
+          <li>Create a password named "Offline Email AI" and paste it into the app.</li>
+        </ol>
+        <p>Yahoo and some other providers have the same requirement.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>What does "Loading AI model…" mean?</summary>
+      <div class="faq-body">
+        <p>Offline Email AI loads its language model into memory the first time you open it and after the app has been purged from memory. This takes a few seconds on newer iPhones and up to fifteen seconds on older ones. The status line changes to <strong>AI is ready for you</strong> when it finishes.</p>
+      </div>
+    </details>
+
+    <h2>Using the app</h2>
+
+    <details>
+      <summary>How do I summarize my inbox?</summary>
+      <div class="faq-body">
+        <p>Open the inbox and tap the <strong>AI summary</strong> button in the toolbar. Choose <em>All emails</em> or <em>Unread only</em>. The app fetches each message body one at a time and streams a short summary beneath the header — you can stop at any time.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>What do the red, orange, and green dots mean?</summary>
+      <div class="faq-body">
+        <p>They are urgency scores the AI assigns to individual messages. Red means high priority, orange means medium, green means low. Scoring happens on-device and updates as you open each message.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Can I use a cloud model instead of the on-device one?</summary>
+      <div class="faq-body">
+        <p>Yes. Go to <strong>Settings &rarr; AI Model</strong> and pick a cloud provider (OpenAI, Anthropic, Gemini, or a custom endpoint). You'll need an API key from that provider. Cloud mode is off by default — the app ships private.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Does the app work offline?</summary>
+      <div class="faq-body">
+        <p>Yes for AI. The on-device model summarizes and scores emails without an internet connection. Sending, receiving, and fetching new email requires a connection to your mail server because the messages live there, not on the developer's servers.</p>
+      </div>
+    </details>
+
+    <h2>Troubleshooting</h2>
+
+    <details>
+      <summary>The app is frozen on "Loading AI model…"</summary>
+      <div class="faq-body">
+        <p>Force-quit the app (swipe it up in the app switcher) and reopen it. If the problem persists on an older device, go to Settings and switch to a smaller model or cloud mode. Report the device model and iOS version to the email below.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Connection test fails with "authentication failed".</summary>
+      <div class="faq-body">
+        <p>Double-check the password. For Gmail and Yahoo, use an App Password rather than your account password. If your provider requires a non-standard port, use the <strong>Custom</strong> provider option at account setup.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>How do I delete everything the app has stored?</summary>
+      <div class="faq-body">
+        <p>Uninstall the app. All cached messages, drafts, credentials, and AI output are stored inside the app's sandbox and are removed by iOS when you delete the app.</p>
+      </div>
+    </details>
+
+    <div class="contact-card">
+      <h3>Still need help?</h3>
+      <p>Email the developer directly. Replies usually come within a day or two.</p>
+      <a class="contact-btn" href="mailto:sivavimelrajhen@gmail.com">Contact support</a>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Offline Email AI. All rights reserved.</p>
+    </footer>
+  </main>
+</body>
+</html>
